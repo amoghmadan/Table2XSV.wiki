@@ -15,6 +15,4 @@ XSV is an acronym for _<u>X</u> Separated Values_. Here X can be C (Comma), T (T
 - GitHub: https://github.com/amoghmadan/Table2XSV
 
 ### How to install?
-```bash
-pip install Table2XSV[all]
-```
+[Guide: How to install?](https://github.com/amoghmadan/Table2XSV/wiki/Install)
